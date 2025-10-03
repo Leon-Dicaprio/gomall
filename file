@@ -1,0 +1,2 @@
+cwgo server --type HTTP --idl ../../idl/frontend/home.proto --service frontend -module github.com/cloudwego/biz-demo/gomall/app2/frontend -I ../../idl
+cwgo server -I ../../idl --type HTTP --service frontend --module github.com/cloudwego/biz-demo/gomall/app2/frontend --idl ../../idl/frontend/auth_page.proto
